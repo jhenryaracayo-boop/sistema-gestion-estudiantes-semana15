@@ -1,0 +1,26 @@
+SISTEMA DE GESTION DE ESTUDIANTES - SEMANA 15
+
+LEE ESTO PRIMERO. NO NECESITAS CAMBIAR CODIGO PARA PROBARLO.
+
+A. PREPARAR MYSQL (SOLO UNA VEZ)
+1. Abre MySQL Workbench y entra a tu conexion local.
+2. Abre database/crear_bd_segura.sql.
+3. Pulsa el boton del rayo para ejecutar todo el script.
+4. Revisa que exista bd_estudiantes > Tables > estudiantes.
+5. No borres tu base anterior. El script no elimina datos.
+
+B. INICIAR EL SISTEMA (CADA VEZ)
+1. Comprueba que el servicio MySQL80 este iniciado. Si no, abre Servicios de Windows y pulsa Iniciar.
+2. Doble clic en INICIAR_BACKEND.bat.
+3. Escribe la contrasena de MySQL root. Si no tiene, pulsa ENTER.
+4. Espera: Started EstudiantesApplication.
+5. En VS Code abre frontend/index.html con Live Server.
+6. Entra al formulario y prueba el CRUD.
+
+C. PRUEBAS AUTOMATICAS
+Doble clic en PROBAR_PRUEBAS.bat. El resultado correcto termina en BUILD SUCCESS.
+
+IMPORTANTE SOBRE WORKBENCH
+Workbench es el programa para administrar MySQL. El servicio MySQL80 es el servidor de base de datos. Ambos deben estar disponibles: Workbench para ejecutar el SQL y MySQL80 encendido para conectar el sistema.
+
+Si aparece un error, no escribas palabras del registro como "Caused by" en la terminal. Envia una captura del primer mensaje [ERROR] y de la linea inmediatamente posterior.
