@@ -1,4 +1,4 @@
-@echo off
+.\PROBAR_PRUEBAS.bat@echo off
  title Pruebas automatizadas - Semana 15
 cd /d "%~dp0"
 set "MVN="
