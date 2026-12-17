@@ -12,32 +12,32 @@ public class Estudiante {
     private Long id;
 
     @NotBlank(message = "Los nombres son obligatorios")
-    @Size(min = 2, max = 60)
+    @Size(min = 2, max = 60, message = "Los nombres deben tener entre 2 y 60 caracteres")
     @Column(nullable = false, length = 60)
     private String nombres;
 
     @NotBlank(message = "Los apellidos son obligatorios")
-    @Size(min = 2, max = 60)
+    @Size(min = 2, max = 60, message = "Los apellidos deben tener entre 2 y 60 caracteres")
     @Column(nullable = false, length = 60)
     private String apellidos;
 
     @NotBlank(message = "El DNI es obligatorio")
-    @Pattern(regexp = "[0-9]{8}")
+    @Pattern(regexp = "[0-9]{8}", message = "El DNI debe tener 8 dígitos")
     @Column(nullable = false, unique = true, length = 8)
     private String dni;
 
     @NotBlank(message = "El correo es obligatorio")
     @Email(message = "Correo inválido")
-    @Size(max = 120)
+    @Size(max = 120, message = "El correo no debe superar 120 caracteres")
     @Column(nullable = false, length = 120)
     private String correo;
 
-    @Min(15)
-    @Max(100)
+    @NotNull(message = "La edad es obligatoria")
+    @Min(value = 15, message = "La edad mínima es 15 años")
+    @Max(value = 100, message = "La edad máxima es 100 años")
     @Column(nullable = true)
     private Integer edad;
 
-    // NUEVO CAMPO: CARRERA
     @Column(name = "carrera", length = 120)
     private String carrera;
 
