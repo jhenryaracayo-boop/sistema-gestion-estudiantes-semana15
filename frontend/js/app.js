@@ -3,8 +3,10 @@
 // SEMANA 15 - CRUD COMPLETO
 // ============================================
 
-// Conexión con Spring Boot
-const API_URL = "http://localhost:8080/api/estudiantes";
+// Conexión con Spring Boot: local con Live Server, Render cuando está publicado
+const API_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
+    ? "http://localhost:8080/api/estudiantes"
+    : "https://sistema-gestion-estudiantes-sesion14.onrender.com/api/estudiantes";
 
 // Elementos del HTML
 const form = document.getElementById("formEstudiante");
@@ -187,10 +189,7 @@ async function registrarEstudiante(datos) {
             return;
         }
 
-        mostrarMensaje(
-            "Estudiante registrado correctamente.",
-            "success"
-        );
+        mostrarMensaje("Estudiante registrado correctamente.", "success");
 
         limpiarFormulario();
         await cargarEstudiantes();
@@ -244,10 +243,7 @@ async function actualizarEstudiante(id, datos) {
             return;
         }
 
-        mostrarMensaje(
-            "Estudiante actualizado correctamente.",
-            "success"
-        );
+        mostrarMensaje("Estudiante actualizado correctamente.", "success");
 
         limpiarFormulario();
         await cargarEstudiantes();
@@ -279,10 +275,7 @@ async function eliminarEstudiante(id) {
             return;
         }
 
-        mostrarMensaje(
-            "Estudiante eliminado correctamente.",
-            "success"
-        );
+        mostrarMensaje("Estudiante eliminado correctamente.", "success");
 
         await cargarEstudiantes();
 
